@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Azules -->
+    <color name="pastel_blue_light">#B0E0E6</color>
+    <color name="pastel_blue_medium">#87CEEB</color>
+    <color name="pastel_blue_dark">#ADD8E6</color>
+    <!-- Verdes -->
+    <color name="pastel_mint">#98FB98</color>
+    <color name="pastel_seafoam">#9FE2BF</color>
+    <color name="pastel_sage">#BCEBCB</color>
+    <!-- Rosas y Morados -->
+    <color name="pastel_rose">#FFE4E1</color>
+    <color name="pastel_lilac">#C8A2C8</color>
+    <color name="pastel_mauve">#E0B0FF</color>
+    <!-- Neutros -->
+    <color name="pastel_cream">#FFFDD0</color>
+    <color name="pastel_beige">#F5F5DC</color>
+    <color name="pastel_gray">#D3D3D3</color>
+
+    <!-- Azules intensos -->
+    <color name="pastel_blue_vibrant">#4FC3F7</color>    <!-- Azul eléctrico pastel -->
+    <color name="pastel_blue_strong">#29B6F6</color>     <!-- Azul cielo intenso -->
+    <color name="pastel_turquoise">#00E5FF</color>       <!-- Turquesa vibrante -->
+    <!-- Rosas y Magenta fuertes -->
+    <color name="pastel_pink_vibrant">#FF80AB</color>    <!-- Rosa neón -->
+    <color name="pastel_magenta">#FF4081</color>         <!-- Magenta pastel fuerte -->
+    <color name="pastel_hot_pink">#FF5C8D</color>        <!-- Rosa intenso -->
+    <!-- Verdes vibrantes -->
+    <color name="pastel_green_vibrant">#69F0AE</color>   <!-- Verde menta eléctrico -->
+    <color name="pastel_lime">#CCFF90</color>            <!-- Lima neón -->
+    <color name="pastel_emerald">#64FFDA</color>         <!-- Esmeralda brillante -->
+    <!-- Morados intensos -->
+    <color name="pastel_purple_vibrant">#B388FF</color>  <!-- Púrpura luminoso -->
+    <color name="pastel_violet">#8C9EFF</color>          <!-- Violeta eléctrico -->
+    <color name="pastel_lavender_strong">#EA80FC</color> <!-- Lavanda neón -->
+    <!-- Naranjas y Amarillos fuertes -->
+    <color name="pastel_orange_vibrant">#FFAB40</color>  <!-- Naranja intenso -->
+    <color name="pastel_yellow_strong">#FFFF8D</color>   <!-- Amarillo brillante -->
+    <color name="pastel_amber">#FFD740</color>           <!-- Ámbar luminoso -->
+    <!-- Rojos pastel intensos -->
+    <color name="pastel_red_strong">#FF5252</color>      <!-- Rojo coral fuerte -->
+    <color name="pastel_coral">#FF8A65</color>           <!-- Coral vibrante -->
+</resources>
